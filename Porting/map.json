@@ -19,7 +19,8 @@
     "sources": [
       "Sources/SwiftAIHuggingFace/HuggingFaceModels.swift",
       "Sources/SwiftAIHuggingFace/HuggingFaceProvider.swift",
-      "Sources/SwiftAIHuggingFace/HuggingFaceProviderSettings.swift"
+      "Sources/SwiftAIHuggingFace/HuggingFaceProviderSettings.swift",
+      "Sources/SwiftAIHuggingFace/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIHuggingFaceTests/FixtureDownloadTransport.swift",
