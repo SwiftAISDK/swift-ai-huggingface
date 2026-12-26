@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/huggingface",
-      "reviewedVersion": "2.0.102",
+      "reviewedVersion": "2.0.114",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.huggingFace`, `HuggingFaceProvider`, `HuggingFaceResponsesLanguageModel`, `HuggingFaceProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-huggingface/Porting/map.json and the package test suite. Matching-release comparison for 2.0.107 to 2.0.114.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-3eH15OGAZfiYjymiWqbobVbLbOIkVUHVvk5NIpfl3t4+QlgEy3W11PgxYrvjlOdH0b6c2w0DY0kI/8QqC4im+g==",
-      "sourceRef": "npm:@ai-sdk/huggingface@2.0.102",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-He/6xISczlEw43ueXUPnK38H0IjhyMthxkD/d/VEkemneNijkHwLaGMT7OefImS13Hgl1UWrkuwkm1GksKqGuA==",
+      "sourceRef": "npm:@ai-sdk/huggingface@2.0.114",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Update the request identity. The release changes provider option inference in TypeScript. The native options and the published model entries have the same runtime contract."
     }
   ]
 }
